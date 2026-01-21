@@ -58,6 +58,7 @@ This anaylsis was conducted to address the following questions:
 * Coastal and central states show higher brewery density
 * States like **California and Colorado** stand out as strong brewery hubs
 
+<img width="718" height="332" alt="image" src="https://github.com/user-attachments/assets/1c565052-8ba2-46f8-880c-35fa0a1df0a9" />
 <img width="917" height="532" alt="image" src="https://github.com/user-attachments/assets/e912907d-4032-4b4e-bcee-611984d24705" />
 
 ### Brewery Types
