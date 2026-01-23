@@ -61,11 +61,13 @@ This anaylsis was conducted to address the following questions:
 <img width="718" height="332" alt="image" src="https://github.com/user-attachments/assets/1c565052-8ba2-46f8-880c-35fa0a1df0a9" />
 <img width="917" height="532" alt="image" src="https://github.com/user-attachments/assets/e912907d-4032-4b4e-bcee-611984d24705" />
 
-### Brewery Types
+### Brewery Contribution
 * Micro and planning breweries make up a significant portion of the dataset
 * Fewer large or specialized breweries exist, suggesting:
   * High competition in small-scale brewing
 
+<img width="543" height="534" alt="image" src="https://github.com/user-attachments/assets/66dc6318-aaf6-4984-af7d-2f0a84376fae" />
+    
 # Recommendations:
 Based on our analysis and findings, we would propose the following strategies:
 * Target underrepresented cities for brewery expansion to reduce competition
