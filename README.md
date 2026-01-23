@@ -66,8 +66,8 @@ This anaylsis was conducted to address the following questions:
 * Fewer large or specialized breweries exist, suggesting:
   * High competition in small-scale brewing
 
-<img width="543" height="534" alt="image" src="https://github.com/user-attachments/assets/66dc6318-aaf6-4984-af7d-2f0a84376fae" />
-    
+<img width="769" height="606" alt="image" src="https://github.com/user-attachments/assets/fe6cbe61-0251-4eb7-aa5c-efdefbfaa135" />
+
 # Recommendations:
 Based on our analysis and findings, we would propose the following strategies:
 * Target underrepresented cities for brewery expansion to reduce competition
